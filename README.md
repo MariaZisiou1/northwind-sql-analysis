@@ -27,6 +27,7 @@ It was created as a junior data analyst portfolio project to practice real-world
 - Calculated revenue per order using Quantity × UnitPrice
 - Use of CTEs for cleaner queries
 
+
 **Business Insights:**
 - Identifying most profitable products and categories
 - Tracking top-performing customers
